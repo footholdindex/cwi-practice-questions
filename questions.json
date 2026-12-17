@@ -1,0 +1,1750 @@
+{
+  "title": "CWI Part A practice questions",
+  "version": "1.0.0",
+  "publisher": "Root Pass Prep",
+  "url": "https://rootpassprep.com",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "note": "Original practice questions, not real exam questions. Not affiliated with or endorsed by the American Welding Society. AWS and CWI are named only to describe the exam.",
+  "questions": [
+    {
+      "id": "A01",
+      "set": "part-a",
+      "topic": "Welding and cutting processes",
+      "question": "Which of these is NOT a job done by the covering on a shielded metal arc welding (SMAW) electrode?",
+      "options": [
+        "Producing a gas shield that protects the arc and molten pool from air",
+        "Supplying deoxidizers and, in some electrodes, alloying elements",
+        "Forming a slag that covers and protects the bead while it cools",
+        "Delivering shielding gas from an external cylinder through the electrode holder"
+      ],
+      "answer": "D",
+      "explanation": "SMAW does not require an external shielding gas supply. The electrode covering produces shielding gas and slag, supplies deoxidizers and may contribute alloying elements to the weld metal. Alloying elements can also come from the electrode core wire. Slag formation is one of the covering's intended functions.",
+      "sources": [
+        {
+          "name": "TWI - Manual Metal Arc Welding",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/the-manual-metal-arc-process-mma-welding-002"
+        },
+        {
+          "name": "TWI - Welding Consumables Part 1",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/welding-consumables-part-1-082"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A01"
+    },
+    {
+      "id": "A02",
+      "set": "part-a",
+      "topic": "Welding and cutting processes",
+      "question": "A shop welds 1-in.-thick carbon steel plate with GMAW. Which metal transfer mode carries the greatest risk of incomplete fusion on this plate because of its low heat input?",
+      "options": [
+        "Spray transfer",
+        "Globular transfer",
+        "Pulsed-spray transfer",
+        "Short-circuiting transfer"
+      ],
+      "answer": "D",
+      "explanation": "In short-circuiting transfer the wire touches the pool many times a second at low current and voltage, so heat input is low: useful on thin sheet and out of position, but prone to incomplete fusion on thick sections. Pulsed spray also runs at a lower average current than spray, but it keeps an open arc with high-energy peaks and is used on thick plate.",
+      "sources": [
+        {
+          "name": "Wikipedia - Gas metal arc welding",
+          "url": "https://en.wikipedia.org/wiki/Gas_metal_arc_welding"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A02"
+    },
+    {
+      "id": "A03",
+      "set": "part-a",
+      "topic": "Welding and cutting processes",
+      "question": "For GTAW of carbon steel on direct current, which electrode polarity is normally used, and why?",
+      "options": [
+        "DCEN, because most of the arc heat goes into the work and the tungsten stays cooler",
+        "DCEP, because most of the arc heat goes into the work",
+        "DCEP, because it gives the deepest penetration with the smallest tungsten",
+        "DCEN, because it gives the strongest oxide-cleaning action on the plate"
+      ],
+      "answer": "A",
+      "explanation": "With DCEN the work is positive and typically receives most of the arc heat. At the same current the tungsten runs cooler than with DCEP. DCEP promotes oxide removal at the work surface but heats the tungsten more intensely, reducing its current capacity and generally giving shallower penetration.",
+      "sources": [
+        {
+          "name": "TWI - Tungsten Inert Gas Welding",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/tungsten-inert-gas-tig-or-gta-welding-006"
+        },
+        {
+          "name": "TWI - TIG power sources",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-how-do-i-choose-a-suitable-power-source-for-tig-gta-welding"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A03"
+    },
+    {
+      "id": "A04",
+      "set": "part-a",
+      "topic": "Welding and cutting processes",
+      "question": "Which statement about submerged arc welding (SAW) is correct?",
+      "options": [
+        "The arc is fully visible, so the operator can watch the pool as in GMAW, and it is used in all positions.",
+        "It uses a non-consumable tungsten electrode, with filler wire fed separately into the pool.",
+        "It needs an external shielding gas in addition to the flux, because the flux alone cannot keep air out.",
+        "The arc burns under a layer of granular flux and is not normally visible; welding is mostly flat or horizontal fillet."
+      ],
+      "answer": "D",
+      "explanation": "Granular flux covers the arc and protects the weld pool. SAW uses a consumable electrode and normally needs no external shielding gas. Keeping the flux, molten metal and slag in place favors flat welding and horizontal fillets.",
+      "sources": [
+        {
+          "name": "TWI - Submerged Arc Welding",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-submerged-arc-welding"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A04"
+    },
+    {
+      "id": "A05",
+      "set": "part-a",
+      "topic": "Welding and cutting processes",
+      "question": "A shop must cut 1/2-in. type 304 stainless steel and 1/2-in. aluminum plate, with no powder or flux added to the cutting stream. Which process suits both?",
+      "options": [
+        "Oxyacetylene cutting",
+        "Oxy-propane cutting",
+        "Plasma arc cutting",
+        "Oxy-natural gas cutting"
+      ],
+      "answer": "C",
+      "explanation": "Oxyfuel cutting works only when the metal burns in the oxygen jet and its oxide melts below the metal itself; stainless steel and aluminum form refractory oxides, so changing the fuel gas does not help. Plasma arc cutting melts the metal with a constricted arc and cuts both.",
+      "sources": [
+        {
+          "name": "TWI - Oxyfuel Cutting",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/oxyfuel-cutting-process-and-fuel-gases-049"
+        },
+        {
+          "name": "TWI - Plasma Arc Cutting",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/cutting-processes-plasma-arc-cutting-process-and-equipment-considerations-051"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A05"
+    },
+    {
+      "id": "A06",
+      "set": "part-a",
+      "topic": "Joints and weld terminology",
+      "question": "Which term names a weld type and is absent from the list of five basic joint types?",
+      "options": [
+        "Lap",
+        "Edge",
+        "Fillet",
+        "Corner"
+      ],
+      "answer": "C",
+      "explanation": "Butt, corner, edge, lap and T are the five basic joint types. Edge can describe either a joint or a weld. Fillet describes a weld, such as the weld joining the members of a lap joint.",
+      "sources": [
+        {
+          "name": "Wikipedia - Welding joint",
+          "url": "https://en.wikipedia.org/wiki/Welding_joint"
+        },
+        {
+          "name": "Miller - The 5 basic types of weld joints",
+          "url": "https://www.millerwelds.com/en-US/resources/knowledge-hub/welding-basics/a-guide-to-the-5-basic-types-of-weld-joints-and-tips-for-improving-results"
+        },
+        {
+          "name": "LibreTexts - Edge weld symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.10%3A_Edge_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A06"
+    },
+    {
+      "id": "A07",
+      "set": "part-a",
+      "topic": "Joints and weld terminology",
+      "question": "Two plates meet at 90° with no root opening. A flat-faced fillet weld has two 3/8-in. legs. What is its theoretical throat to the nearest 0.001 in.?",
+      "options": [
+        "0.188 in.",
+        "0.265 in.",
+        "0.375 in.",
+        "0.530 in."
+      ],
+      "answer": "B",
+      "explanation": "The weld cross section forms an isosceles right triangle. The perpendicular distance from the joint root to the face is 0.375/√2 = 0.265 in. The face itself is 0.375√2 = 0.530 in. long.",
+      "sources": [
+        {
+          "name": "Wikipedia - Special right triangle",
+          "url": "https://en.wikipedia.org/wiki/Special_right_triangle"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A07"
+    },
+    {
+      "id": "A08",
+      "set": "part-a",
+      "topic": "Welding symbols",
+      "question": "On a welding symbol drawn to the AWS system, the fillet weld symbol is placed below the reference line. Where is the weld made?",
+      "options": [
+        "On the arrow side of the joint",
+        "On the other side of the joint",
+        "On both sides of the joint",
+        "Wherever the welder chooses; only the size is specified"
+      ],
+      "answer": "A",
+      "explanation": "For an AWS fillet weld symbol, the triangle below the reference line specifies the arrow side. A triangle above specifies the other side. Triangles in both locations specify both sides.",
+      "sources": [
+        {
+          "name": "TWI - Weld Symbols",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols"
+        },
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A08"
+    },
+    {
+      "id": "A09",
+      "set": "part-a",
+      "topic": "Welding symbols",
+      "question": "A welding symbol has a small flag where the arrow meets the reference line. What does the flag tell the fabricator?",
+      "options": [
+        "Make the weld in the field (at the erection site), not in the shop",
+        "Weld all the way around the joint, as on a tube to a plate",
+        "Grind the weld flush with the base metal after welding",
+        "Examine the finished weld by radiographic testing"
+      ],
+      "answer": "A",
+      "explanation": "The flag is the field weld symbol: the part may be fitted in the shop, but this weld is made at the site. Weld-all-around is a small circle at the same junction, which is why the two are easily confused.",
+      "sources": [
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A09"
+    },
+    {
+      "id": "A10",
+      "set": "part-a",
+      "topic": "Welding symbols",
+      "question": "A fillet weld symbol shows 1/4 to the left of the triangle and 2-6 to the right (dimensions in inches). What does 2-6 mean?",
+      "options": [
+        "Two welds, each 6 in. long",
+        "Weld segments 2 in. long with 6 in. of unwelded space between them",
+        "A 2-in. leg on one member and a 6-in. leg on the other",
+        "Weld segments 2 in. long whose centers are 6 in. apart"
+      ],
+      "answer": "D",
+      "explanation": "To the right of the weld symbol, the first number is the segment length and the second the pitch, measured center to center, so the clear space between segments here is 6 − 2 = 4 in. Reading the pitch as the gap between segments is the usual mistake.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A10"
+    },
+    {
+      "id": "A11",
+      "set": "part-a",
+      "topic": "Discontinuities",
+      "question": "A fillet weld has a narrow channel along one toe. The arc washed away part of the plate there, and the deposited metal stopped short of filling the channel. Which conditions most likely produced this profile?",
+      "options": [
+        "A high current setting combined with rapid travel along the joint",
+        "A low current setting combined with a short arc and slow travel",
+        "Electrodes stored in damp air and oil left on the plate",
+        "A root gap too small for the selected electrode diameter"
+      ],
+      "answer": "A",
+      "explanation": "The channel is undercut. High current can melt more plate at the edge of the bead, while fast travel leaves less filler metal per inch to replace it. Low current and slow travel tend to build up the bead. Moisture and oil suggest porosity, and a tight gap can restrict access to the root.",
+      "sources": [
+        {
+          "name": "TWI - Geometric Shape Imperfections",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/a-general-review-of-geometric-shape-imperfections-types-and-causes-part-1-067"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A11"
+    },
+    {
+      "id": "A12",
+      "set": "part-a",
+      "topic": "Discontinuities",
+      "question": "Radiographs show scattered porosity in welds made with E7018 electrodes that had been left out of the holding oven over a humid weekend. What is the most likely cause?",
+      "options": [
+        "Moisture picked up by the electrode covering",
+        "Interpass temperature too low",
+        "Root opening too narrow",
+        "Travel speed too slow"
+      ],
+      "answer": "A",
+      "explanation": "A low-hydrogen covering can absorb moisture in humid air. Moisture can supply hydrogen to the pool, and gas trapped during solidification can leave pores. Diffusible hydrogen also increases cracking risk. A tight root opening can hinder root penetration but gives less reason to suspect scattered gas pores here.",
+      "sources": [
+        {
+          "name": "TWI - Weldability of Carbon Manganese and Low Alloy Steels",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weldability-of-materials-carbon-manganese-and-low-alloy-steels-019"
+        },
+        {
+          "name": "TWI - Hydrogen Cracks in Steels",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-prevention-and-best-practice-046"
+        },
+        {
+          "name": "TWI - Incomplete Root Fusion or Penetration",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-defects-imperfections-incomplete-root-fusion-or-penetration-040"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A12"
+    },
+    {
+      "id": "A13",
+      "set": "part-a",
+      "topic": "Discontinuities",
+      "question": "A crack is found at the toe of a fillet weld, in the heat-affected zone of a high-strength steel, 36 hours after welding. The weld passed visual inspection once it had cooled, and no post-weld heat treatment was done. Which type of cracking fits best?",
+      "options": [
+        "Hot (solidification) cracking",
+        "Crater cracking",
+        "Reheat cracking",
+        "Hydrogen-induced (delayed) cracking"
+      ],
+      "answer": "D",
+      "explanation": "Diffusible hydrogen, a susceptible microstructure and tensile stress can cause delayed cracking near the weld toe in the heat-affected zone. The location and timing favor this mechanism. Solidification cracks form in freezing weld metal, including at a crater. No reheating cycle is described. An earlier visual inspection could have missed a small or subsurface crack.",
+      "sources": [
+        {
+          "name": "TWI - Hydrogen Cracks in Steels",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-prevention-and-best-practice-046"
+        },
+        {
+          "name": "TWI - Cracking mechanisms",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-precautions-should-i-take-to-avoid-cracking-when-welding-creep-heat-resistant-steels"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A13"
+    },
+    {
+      "id": "A14",
+      "set": "part-a",
+      "topic": "Discontinuities",
+      "question": "Which of these joints is most at risk of lamellar tearing?",
+      "options": [
+        "A butt joint between two thin steel sheets, welded from one side",
+        "A lap joint in aluminum sheet, with fillet welds on both laps",
+        "A complete-penetration T-joint where weld shrinkage pulls through the thickness of a thick rolled plate",
+        "A small fillet weld attaching a bracket to a thick steel casting"
+      ],
+      "answer": "C",
+      "explanation": "Lamellar tearing occurs in susceptible rolled plate when weld shrinkage produces through-thickness tensile strains and the material has limited through-thickness ductility, often because of elongated nonmetallic inclusions. The tears generally run parallel to the plate surface. Highly restrained, complete-penetration T-joints, corner joints and cruciform joints are particularly susceptible. Conventional butt joints generally carry much less risk, and castings lack the inclusion bands produced by rolling.",
+      "sources": [
+        {
+          "name": "TWI - Lamellar Tearing",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-lamellar-tearing-047"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A14"
+    },
+    {
+      "id": "A15",
+      "set": "part-a",
+      "topic": "NDE",
+      "question": "Liquid penetrant testing can detect which of these?",
+      "options": [
+        "Porosity 1/16 in. below a ground weld surface",
+        "A lamination at mid-thickness of a plate, tested from the plate face",
+        "Incomplete fusion at the root of a weld, tested only from the cap side",
+        "A crack open to the surface of a nonporous part"
+      ],
+      "answer": "D",
+      "explanation": "Penetrant can only enter, and so reveal, discontinuities open to the surface being tested. Porosity just below a ground surface is the tempting choice, but if no pore breaks the surface the penetrant cannot reach it.",
+      "sources": [
+        {
+          "name": "TWI - Liquid Penetrant and Magnetic Particle Inspection",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/non-destructive-examination-nde-part-1-liquid-penetrant-and-magnetic-particle-inspection-122"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A15"
+    },
+    {
+      "id": "A16",
+      "set": "part-a",
+      "topic": "NDE",
+      "question": "Magnetic particle testing is NOT suitable for which base metal?",
+      "options": [
+        "ASTM A36 carbon steel",
+        "AISI 4130 low-alloy steel",
+        "Solution-annealed Type 304 austenitic stainless steel",
+        "Ferritic ductile cast iron"
+      ],
+      "answer": "C",
+      "explanation": "Magnetic particle testing requires a ferromagnetic test region. Solution-annealed 304 is predominantly austenitic and generally unsuitable. The two steels in A and B and the ferritic matrix of the ductile iron in D support magnetization.",
+      "sources": [
+        {
+          "name": "TWI - Liquid Penetrant and Magnetic Particle Inspection",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/non-destructive-examination-nde-part-1-liquid-penetrant-and-magnetic-particle-inspection-122"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A16"
+    },
+    {
+      "id": "A17",
+      "set": "part-a",
+      "topic": "NDE",
+      "question": "For discontinuities of comparable overall extent in a steel weld, which is most likely to give very little contrast on a conventional radiograph?",
+      "options": [
+        "Scattered porosity throughout the weld metal",
+        "An elongated slag inclusion between weld passes",
+        "A tungsten inclusion in a GTAW root pass",
+        "A tight plane of incomplete fusion with the beam nearly perpendicular to the plane"
+      ],
+      "answer": "D",
+      "explanation": "A beam crossing a tight separation nearly square-on passes through very little gap, so the image may show almost no contrast. A beam traveling along the plane can cross much more gap. Pores, slag and tungsten commonly produce a larger change in attenuation. A suitably directed ultrasonic beam can give a strong reflection from a planar discontinuity.",
+      "sources": [
+        {
+          "name": "TWI - Radiography of Thin Section Welds",
+          "url": "https://www.twi-global.com/technical-knowledge/published-papers/radiography-of-thin-section-welds-part-1-practical-approach-september-2002"
+        },
+        {
+          "name": "TWI - Ultrasonic Examination Part 1",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+        },
+        {
+          "name": "TWI - Inspection Capability",
+          "url": "https://www.twi-global.com/technical-knowledge/published-papers/welds-their-quality-and-inspection-capability-for-high-integrity-structures-and-components-april-1999"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A17"
+    },
+    {
+      "id": "A18",
+      "set": "part-a",
+      "topic": "NDE",
+      "question": "Before welding, a plate is checked for laminations. Which ultrasonic technique is normally used?",
+      "options": [
+        "Straight-beam (0°) longitudinal-wave testing from the plate surface",
+        "70° angle-beam shear-wave testing",
+        "45° angle-beam shear-wave testing across the future weld line",
+        "Surface-wave testing along the plate face"
+      ],
+      "answer": "A",
+      "explanation": "Laminations lie parallel to the plate surface, so a straight beam strikes them square-on and returns a strong echo (the same probe also measures thickness). Angle beams are aimed at flaws inclined to the surface, such as sidewall lack of fusion, and would glance off a lamination.",
+      "sources": [
+        {
+          "name": "TWI - Ultrasonic Examination Part 1",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A18"
+    },
+    {
+      "id": "A19",
+      "set": "part-a",
+      "topic": "Destructive testing",
+      "question": "A guided bend test on a welder qualification coupon is used mainly to show the weld's:",
+      "options": [
+        "Hardness",
+        "Soundness and ductility",
+        "Impact toughness at low temperature",
+        "Ultimate tensile strength"
+      ],
+      "answer": "B",
+      "explanation": "The outer surface stretches during bending. Limited ductility or discontinuities near that surface can cause visible openings. The examiner evaluates them against the applicable acceptance criteria. The test assesses soundness and ductility without measuring tensile strength, hardness or impact energy.",
+      "sources": [
+        {
+          "name": "TWI - Bend Testing",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/bend-testing-073"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A19"
+    },
+    {
+      "id": "A20",
+      "set": "part-a",
+      "topic": "Destructive testing",
+      "question": "A specification requires the weld metal to absorb at least a stated energy, in ft·lbf, when broken at −20 °F. Which test is it calling for?",
+      "options": [
+        "Rockwell hardness test",
+        "Guided bend test",
+        "Charpy V-notch impact test",
+        "Nick-break test"
+      ],
+      "answer": "C",
+      "explanation": "The Charpy V-notch test breaks a notched bar with a pendulum at a set temperature and records the energy absorbed, as a measure of notch toughness. A nick-break test also breaks the weld, but only so the fracture faces can be examined for discontinuities; it measures no energy.",
+      "sources": [
+        {
+          "name": "TWI - Charpy Impact Testing",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-charpy-testing"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A20"
+    },
+    {
+      "id": "A21",
+      "set": "part-a",
+      "topic": "Metallurgy and heat control",
+      "question": "A pass is welded at 25 V and 200 A with a travel speed of 8 in./min. What is the heat input, calculated without a process-efficiency factor?",
+      "options": [
+        "0.63 kJ/in.",
+        "3.75 kJ/in.",
+        "37.5 kJ/in.",
+        "625 kJ/in."
+      ],
+      "answer": "C",
+      "explanation": "Heat input = (volts × amps × 60) / (1000 × travel speed in in./min) = (25 × 200 × 60) / (1000 × 8) = 37.5 kJ/in. Leaving out the factor of 60 (seconds per minute) gives the tempting 0.63 kJ/in.",
+      "sources": [
+        {
+          "name": "Hobart - Filler metal glossary (heat input)",
+          "url": "https://hobartbrothers.com/support/filler-metal-glossary.html"
+        },
+        {
+          "name": "TWI - Heat Input and Arc Energy",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-difference-between-heat-input-and-arc-energy"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A21"
+    },
+    {
+      "id": "A22",
+      "set": "part-a",
+      "topic": "Metallurgy and heat control",
+      "question": "What is the main reason for preheating a thick joint in a higher-carbon steel before welding?",
+      "options": [
+        "To speed up cooling, so the heat-affected zone forms a harder structure",
+        "To slow cooling, limit HAZ hardening and allow more time for hydrogen to escape, reducing cracking risk",
+        "To raise the tensile strength of the filler metal deposited in the joint",
+        "To burn off mill scale and oil so the joint needs no other cleaning"
+      ],
+      "answer": "B",
+      "explanation": "A thick joint can conduct heat away quickly. Suitable preheat slows cooling, which can reduce formation of hard, crack-susceptible structures in the HAZ and give diffusible hydrogen more time to escape.",
+      "sources": [
+        {
+          "name": "TWI - Weldability of Carbon Manganese and Low Alloy Steels",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weldability-of-materials-carbon-manganese-and-low-alloy-steels-019"
+        },
+        {
+          "name": "TWI - Preheat and Hydrogen Cracking",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-do-increased-preheat-and-heat-input-always-reduce-the-risk-of-hydrogen-cracking"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A22"
+    },
+    {
+      "id": "A23",
+      "set": "part-a",
+      "topic": "Metallurgy and heat control",
+      "question": "The IIW carbon equivalent is CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15, in weight percent. Adding 0.10% of which element raises CE the most, and what does a higher CE generally call for?",
+      "options": [
+        "Carbon; more preheat",
+        "Manganese; less preheat",
+        "Nickel; more preheat",
+        "Carbon; less preheat"
+      ],
+      "answer": "A",
+      "explanation": "Carbon counts in full (0.10 added to CE), against about 0.017 for manganese, 0.02 for chromium, molybdenum or vanadium, and 0.007 for nickel or copper. A higher CE means higher hardenability and more susceptibility to hydrogen cracking, so more preheat or other precautions; 'carbon; less preheat' names the right element but the wrong consequence.",
+      "sources": [
+        {
+          "name": "TWI - Welding of Hydrogen Charged Steel",
+          "url": "https://www.twi-global.com/technical-knowledge/published-papers/welding-of-hydrogen-charged-steel-for-modification-or-repair"
+        },
+        {
+          "name": "TWI - Carbon Equivalent Formulas",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-difference-between-the-various-carbon-equivalent-formulae-used-in-relation-to-hydrogen-cracking"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A23"
+    },
+    {
+      "id": "A24",
+      "set": "part-a",
+      "topic": "Filler metals",
+      "question": "In the SMAW electrode classification E7018, what does '70' indicate?",
+      "options": [
+        "Minimum yield strength of 70 ksi",
+        "Minimum tensile strength of 70 ksi",
+        "70% iron powder in the covering",
+        "Maximum electrode diameter of 0.070 in."
+      ],
+      "answer": "B",
+      "explanation": "The first two digits give the minimum tensile strength of the weld metal in ksi; the '1' means all positions and the '8' a low-hydrogen, iron-powder covering for AC or DCEP. The figure is a tensile strength, not a yield strength.",
+      "sources": [
+        {
+          "name": "Red-D-Arc – Electrode classification digits and position designations. For the E7018 current and polarity example, use the Lincoln Electric Excalibur 7018 XMR data sheet.",
+          "url": "https://www.red-d-arc.com/en-us/welding-electrode-classifications"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A24"
+    },
+    {
+      "id": "A25",
+      "set": "part-a",
+      "topic": "Filler metals",
+      "question": "In the AWS A5.20 classification E71T-1C, what does the final C indicate?",
+      "options": [
+        "The electrode is for carbon steel only",
+        "It is classified with 100% carbon dioxide shielding gas",
+        "The wire has a copper coating",
+        "The weld metal must meet a Charpy impact requirement"
+      ],
+      "answer": "B",
+      "explanation": "The C identifies 100% carbon dioxide as the shielding gas used for classification. The 1 immediately after 7 indicates all-position capability. T identifies a tubular electrode. The final C does not specify an impact test or a coating.",
+      "sources": [
+        {
+          "name": "MaterialWelding - E71T-1C",
+          "url": "https://materialwelding.com/what-is-e71t-1ch4-flux-core-wire-specification-meaning/"
+        },
+        {
+          "name": "Lincoln Electric - Product Data",
+          "url": "https://ch-delivery.lincolnelectric.com/api/public/content/ab1d69bceba14336b352ce432f6758e5?v=e1f13a24#page=1"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A25"
+    },
+    {
+      "id": "A26",
+      "set": "part-a",
+      "topic": "Measurement and conversions",
+      "question": "A fillet weld leg measures 9.5 mm. Which fractional-inch size is closest? (1 in. = 25.4 mm exactly.)",
+      "options": [
+        "1/4 in.",
+        "5/16 in.",
+        "3/8 in.",
+        "7/16 in."
+      ],
+      "answer": "C",
+      "explanation": "9.5 mm / 25.4 = 0.374 in., and 3/8 in. = 0.375 in. (9.53 mm). 5/16 in. is 7.94 mm and 7/16 in. is 11.11 mm, both well off.",
+      "sources": [
+        {
+          "name": "NIST Guide to the SI - Appendix B.9",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A26"
+    },
+    {
+      "id": "A27",
+      "set": "part-a",
+      "topic": "Inspector duties",
+      "question": "Before any weld metal has been deposited on a joint, which visual check can the inspector perform on that joint?",
+      "options": [
+        "Measuring the leg size of each fillet weld with a fillet gauge",
+        "Checking joint fit-up, root opening and cleanliness against the drawing and WPS",
+        "Looking for undercut and overlap along the toes of the weld",
+        "Checking that every weld crater has been filled"
+      ],
+      "answer": "B",
+      "explanation": "Check joint preparation, fit-up, root opening and cleanliness against the drawing and WPS while the joint is accessible. Cleanliness also matters between passes. The other choices require deposited weld metal.",
+      "sources": [
+        {
+          "name": "TWI - Welding Inspection",
+          "url": "https://www.twi-global.com/locations/south-east-asia/faqs/what-is-welding-inspection-and-how-to-become-an-inspector"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A27"
+    },
+    {
+      "id": "A28",
+      "set": "part-a",
+      "topic": "Inspector duties",
+      "question": "What does a procedure qualification record (PQR) document?",
+      "options": [
+        "The instructions that welders follow on production joints",
+        "How a test coupon was actually welded, and the results of the tests on it",
+        "The results of one welder's performance qualification test",
+        "The inspector's daily log of production welds and repairs"
+      ],
+      "answer": "B",
+      "explanation": "A PQR records the actual welding variables used on the qualification coupon and the results of the applicable examinations and tests. A WPS gives production welding instructions. A performance qualification record documents an individual’s qualification.",
+      "sources": [
+        {
+          "name": "TWI - Welding Procedure",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/welding-procedure-039"
+        },
+        {
+          "name": "TWI - Procedure Qualification Tests",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-non-destructive-tests-does-asme-ix-specify-for-welding-procedure-qualification-test-pieces"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A28"
+    },
+    {
+      "id": "A29",
+      "set": "part-a",
+      "topic": "Inspector duties",
+      "question": "A crane is waiting. No one has performed the required visual inspection. The supervisor asks the inspector to sign a release stating that the weld has passed that inspection. What should the inspector do?",
+      "options": [
+        "Sign it, since the welder is qualified and the WPS was followed",
+        "Sign it, adding a note that the weld will be checked after the lift",
+        "Withhold the release, document the pending inspection and sign the release only if the required inspection establishes acceptance",
+        "Ask the welder or the supervisor to sign the report in the inspector's place"
+      ],
+      "answer": "C",
+      "explanation": "This release certifies a passing result. Neither the welder’s qualification nor a promise to inspect later supports that claim. The inspector can record the actual status now and report the result once the examination is complete.",
+      "sources": [
+        {
+          "name": "CWB - CSA W178.2 inspector code of ethics",
+          "url": "https://www.cwbgroup.org/document/207"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A29"
+    },
+    {
+      "id": "A30",
+      "set": "part-a",
+      "topic": "Safety",
+      "question": "According to the OSHA guide to filter lens shades (29 CFR 1910.252), which job calls for the darkest filter?",
+      "options": [
+        "Torch soldering",
+        "Oxygen cutting of 1/2-in. plate",
+        "Torch brazing",
+        "Shielded metal arc welding with a 1/8-in. electrode"
+      ],
+      "answer": "D",
+      "explanation": "OSHA's guide suggests shade 10 for SMAW with electrodes up to 5/32 in., against 3 or 4 for light oxygen cutting and for torch brazing, and 2 for soldering. Oxygen cutting is the tempting choice because of its bright flame, but the welding arc is far brighter and gives off much more ultraviolet.",
+      "sources": [
+        {
+          "name": "OSHA 1910.252 - Welding, Cutting and Brazing",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252"
+        }
+      ],
+      "url": "https://rootpassprep.com/cwi-part-a-practice-test/#A30"
+    },
+    {
+      "id": "T-welding-processes-1",
+      "set": "topics",
+      "topic": "Welding and cutting processes",
+      "question": "A welder lifts the separate filler rod away from a GTAW pool. What still carries current at the torch tip?",
+      "options": [
+        "The filler rod",
+        "A coating on the rod",
+        "The tungsten electrode",
+        "Granular flux"
+      ],
+      "answer": "C",
+      "explanation": "The tungsten maintains the arc independently of the separate filler rod.",
+      "sources": [
+        {
+          "name": "TWI - Tungsten Inert Gas Welding",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/tungsten-inert-gas-tig-or-gta-welding-006"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/welding-processes/#T-welding-processes-1"
+    },
+    {
+      "id": "T-welding-processes-2",
+      "set": "topics",
+      "topic": "Welding and cutting processes",
+      "question": "What property of an oxide interferes with conventional oxyfuel cutting even if the plate can be preheated?",
+      "options": [
+        "It melts above the melting point of the plate",
+        "It melts below the melting point of the plate",
+        "It flows readily out of the cut",
+        "It is easy for the jet to remove"
+      ],
+      "answer": "A",
+      "explanation": "A stubborn solid oxide layer interferes with clearing the cut as the reaction advances.",
+      "sources": [
+        {
+          "name": "TWI - Oxyfuel Cutting",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/oxyfuel-cutting-process-and-fuel-gases-049"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/welding-processes/#T-welding-processes-2"
+    },
+    {
+      "id": "T-weld-joints-1",
+      "set": "topics",
+      "topic": "Joints and weld terminology",
+      "question": "A vertical stiffener ends halfway across the broad face of a horizontal plate. There is a fillet on each side. What joint appears in cross section?",
+      "options": [
+        "Lap",
+        "T",
+        "Butt",
+        "Edge"
+      ],
+      "answer": "B",
+      "explanation": "The upright ends on the face of the base. Adding a second fillet leaves the T arrangement intact.",
+      "sources": [
+        {
+          "name": "Wikipedia - Welding joint",
+          "url": "https://en.wikipedia.org/wiki/Welding_joint"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/weld-joints/#T-weld-joints-1"
+    },
+    {
+      "id": "T-weld-joints-2",
+      "set": "topics",
+      "topic": "Joints and weld terminology",
+      "question": "A flat equal-leg fillet fills a square corner with no gap. Its theoretical throat is 4.24 mm. About how long is each leg?",
+      "options": [
+        "3 mm",
+        "4.24 mm",
+        "8.48 mm",
+        "6 mm"
+      ],
+      "answer": "D",
+      "explanation": "Multiply the throat by √2 to recover the leg. The result is about 6 mm.",
+      "sources": [
+        {
+          "name": "Wikipedia - Special right triangle",
+          "url": "https://en.wikipedia.org/wiki/Special_right_triangle"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/weld-joints/#T-weld-joints-2"
+    },
+    {
+      "id": "T-welding-symbols-1",
+      "set": "topics",
+      "topic": "Welding symbols",
+      "question": "A fillet triangle sits above the AWS reference line with a flag at the arrow junction. Which instruction fits?",
+      "options": [
+        "Arrow side in the field",
+        "Other side in the field",
+        "Both sides all around",
+        "Arrow side all around"
+      ],
+      "answer": "B",
+      "explanation": "Above selects the other side. The flag locates the work in the field.",
+      "sources": [
+        {
+          "name": "TWI - Weld Symbols",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols"
+        },
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/welding-symbols/#T-welding-symbols-1"
+    },
+    {
+      "id": "T-welding-symbols-2",
+      "set": "topics",
+      "topic": "Welding symbols",
+      "question": "An AWS fillet weld symbol shows 3-8 to the right of the triangle, with dimensions in inches. For one row of equal segments, how far is it from the start of the first segment to the end of the third?",
+      "options": [
+        "11 in.",
+        "16 in.",
+        "19 in.",
+        "24 in."
+      ],
+      "answer": "C",
+      "explanation": "Two pitch intervals put the third start at 16 inches. Add the last 3 inches of weld.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/welding-symbols/#T-welding-symbols-2"
+    },
+    {
+      "id": "T-discontinuities-1",
+      "set": "topics",
+      "topic": "Discontinuities",
+      "question": "A section through a restrained connection shows a tear parallel to the rolled plate face. Which material property would strengthen a diagnosis of lamellar tearing?",
+      "options": [
+        "High electrical conductivity",
+        "High surface hardness alone",
+        "Low through-thickness ductility",
+        "High longitudinal elongation alone"
+      ],
+      "answer": "C",
+      "explanation": "The plate has limited ability to stretch in the direction of the shrinkage pull.",
+      "sources": [
+        {
+          "name": "TWI - Lamellar Tearing",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-lamellar-tearing-047"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/discontinuities/#T-discontinuities-1"
+    },
+    {
+      "id": "T-discontinuities-2",
+      "set": "topics",
+      "topic": "Discontinuities",
+      "question": "Which observation supplies the stress component of the usual hydrogen cracking mechanism?",
+      "options": [
+        "A damp coating",
+        "A hard heat affected zone",
+        "A low room temperature",
+        "Restraint that puts the cooling joint in tension"
+      ],
+      "answer": "D",
+      "explanation": "Restraint can leave the shrinking material under tension. Moisture and hardness point to other parts of the mechanism.",
+      "sources": [
+        {
+          "name": "TWI - Hydrogen Cracks in Steels",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-prevention-and-best-practice-046"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/discontinuities/#T-discontinuities-2"
+    },
+    {
+      "id": "T-nde-1",
+      "set": "topics",
+      "topic": "NDE",
+      "question": "A crack opens only onto the inside face of a nonporous shell. Why might outside PT miss it?",
+      "options": [
+        "The outside has no opening into the crack",
+        "PT requires a magnetic shell",
+        "The crack runs along the weld",
+        "The shell has a curved face"
+      ],
+      "answer": "A",
+      "explanation": "The liquid must reach the opening. Access to the outside alone gives it no route into this crack.",
+      "sources": [
+        {
+          "name": "TWI - Liquid Penetrant and Magnetic Particle Inspection",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/non-destructive-examination-nde-part-1-liquid-penetrant-and-magnetic-particle-inspection-122"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/nde/#T-nde-1"
+    },
+    {
+      "id": "T-nde-2",
+      "set": "topics",
+      "topic": "NDE",
+      "question": "A smooth internal plane tilts away from square incidence during a pulse echo scan. Why might the same probe receive a weaker signal?",
+      "options": [
+        "The flaw becomes shallower",
+        "The metal loses magnetism",
+        "The plane closes under the beam",
+        "The reflected sound travels away from the probe"
+      ],
+      "answer": "D",
+      "explanation": "A change in angle can redirect the echo even with the same reflector area.",
+      "sources": [
+        {
+          "name": "TWI - Ultrasonic Examination Part 1",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/nde/#T-nde-2"
+    },
+    {
+      "id": "T-destructive-testing-1",
+      "set": "topics",
+      "topic": "Destructive testing",
+      "question": "A bend specimen has the weld root on the convex surface. Which region receives the outer fiber stretch?",
+      "options": [
+        "Only the weld face",
+        "The root region",
+        "Only the neutral axis",
+        "The inside surface"
+      ],
+      "answer": "B",
+      "explanation": "The convex surface lengthens around the bend. Here it contains the root.",
+      "sources": [
+        {
+          "name": "TWI - Bend Testing",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/bend-testing-073"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/destructive-testing/#T-destructive-testing-1"
+    },
+    {
+      "id": "T-destructive-testing-2",
+      "set": "topics",
+      "topic": "Destructive testing",
+      "question": "A Charpy report lists 42 J. Which missing detail matters most for comparison with a requirement of 40 J at −10 °C?",
+      "options": [
+        "Bend former diameter",
+        "Welding cable length",
+        "Test temperature",
+        "Surface hardness scale"
+      ],
+      "answer": "C",
+      "explanation": "The energy exceeds 40 J numerically, but the report needs to establish the temperature of the test.",
+      "sources": [
+        {
+          "name": "TWI - Charpy Impact Testing",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-charpy-testing"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/destructive-testing/#T-destructive-testing-2"
+    },
+    {
+      "id": "T-metallurgy-1",
+      "set": "topics",
+      "topic": "Metallurgy and heat control",
+      "question": "At steady power a pass takes 90 seconds instead of 60 seconds to cover the same length. How does unadjusted energy per inch change?",
+      "options": [
+        "It falls by half",
+        "It falls by one third",
+        "It stays constant",
+        "It rises by half"
+      ],
+      "answer": "D",
+      "explanation": "The arc runs for 1.5 times as long over the same distance. Energy per inch scales by the same factor.",
+      "sources": [
+        {
+          "name": "Hobart - Filler metal glossary (heat input)",
+          "url": "https://hobartbrothers.com/support/filler-metal-glossary.html"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/metallurgy/#T-metallurgy-1"
+    },
+    {
+      "id": "T-metallurgy-2",
+      "set": "topics",
+      "topic": "Metallurgy and heat control",
+      "question": "Which pair makes equal contributions to IIW CE when considered separately?",
+      "options": [
+        "0.06% C and 0.36% Mn",
+        "0.06% C and 0.06% Mn",
+        "0.06% C and 0.30% Ni",
+        "0.06% C and 0.90% Cr"
+      ],
+      "answer": "A",
+      "explanation": "Dividing 0.36 by six gives 0.06. Carbon enters without a divisor.",
+      "sources": [
+        {
+          "name": "TWI - Welding of Hydrogen Charged Steel",
+          "url": "https://www.twi-global.com/technical-knowledge/published-papers/welding-of-hydrogen-charged-steel-for-modification-or-repair"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/metallurgy/#T-metallurgy-2"
+    },
+    {
+      "id": "T-filler-metals-1",
+      "set": "topics",
+      "topic": "Filler metals",
+      "question": "Which feature do E7018 and E71T-1C share in these examples?",
+      "options": [
+        "Both use a stick electrode covering",
+        "Both require external carbon dioxide",
+        "Both carry an all-position designation",
+        "Both use 71 as a strength value"
+      ],
+      "answer": "C",
+      "explanation": "The 1 following the strength field indicates position in each case. It comes after 70 on the stick and after 7 on the wire.",
+      "sources": [
+        {
+          "name": "Red-D-Arc – Electrode classification digits and position designations. For the E7018 current and polarity example, use the Lincoln Electric Excalibur 7018 XMR data sheet.",
+          "url": "https://www.red-d-arc.com/en-us/welding-electrode-classifications"
+        },
+        {
+          "name": "MaterialWelding - E71T-1C",
+          "url": "https://materialwelding.com/what-is-e71t-1ch4-flux-core-wire-specification-meaning/"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/filler-metals/#T-filler-metals-1"
+    },
+    {
+      "id": "T-filler-metals-2",
+      "set": "topics",
+      "topic": "Filler metals",
+      "question": "Which line on a weld metal report corresponds to the property encoded by 70 in E7018?",
+      "options": [
+        "Yield strength in psi",
+        "Tensile strength in psi",
+        "Elongation in percent",
+        "Impact energy in joules"
+      ],
+      "answer": "B",
+      "explanation": "Compare the tensile entry with 70,000 psi. Yield has the same units but describes another property.",
+      "sources": [
+        {
+          "name": "Red-D-Arc – Electrode classification digits and position designations. For the E7018 current and polarity example, use the Lincoln Electric Excalibur 7018 XMR data sheet.",
+          "url": "https://www.red-d-arc.com/en-us/welding-electrode-classifications"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/filler-metals/#T-filler-metals-2"
+    },
+    {
+      "id": "T-measurement-1",
+      "set": "topics",
+      "topic": "Measurement and conversions",
+      "question": "A gap measures 7/16 inch. What is that to the nearest tenth of a millimeter?",
+      "options": [
+        "7.0 mm",
+        "10.0 mm",
+        "11.1 mm",
+        "11.9 mm"
+      ],
+      "answer": "C",
+      "explanation": "Seven divided by sixteen is 0.4375. Multiplying by 25.4 gives 11.1125 mm.",
+      "sources": [
+        {
+          "name": "NIST Guide to the SI - Appendix B.9",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/measurement/#T-measurement-1"
+    },
+    {
+      "id": "T-measurement-2",
+      "set": "topics",
+      "topic": "Measurement and conversions",
+      "question": "Which reading is closest to 14.2 mm when rounded to the nearest sixteenth of an inch?",
+      "options": [
+        "9/16 in.",
+        "1/2 in.",
+        "5/8 in.",
+        "11/16 in."
+      ],
+      "answer": "A",
+      "explanation": "14.2 divided by 25.4 gives about 0.5591 inch. That is 8.94 sixteenths, closest to nine.",
+      "sources": [
+        {
+          "name": "NIST Guide to the SI - Appendix B.9",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/measurement/#T-measurement-2"
+    },
+    {
+      "id": "T-inspector-duties-1",
+      "set": "topics",
+      "topic": "Inspector duties",
+      "question": "A shop needs the current range specified for a production pass. Which document should it consult first?",
+      "options": [
+        "A welder qualification record",
+        "The WPS",
+        "An impact test report",
+        "The daily repair list"
+      ],
+      "answer": "B",
+      "explanation": "The WPS gives production instructions. An actual test current on a PQR answers a different question.",
+      "sources": [
+        {
+          "name": "TWI - Welding Procedure",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/welding-procedure-039"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/inspector-duties/#T-inspector-duties-1"
+    },
+    {
+      "id": "T-inspector-duties-2",
+      "set": "topics",
+      "topic": "Inspector duties",
+      "question": "A report has separate entries for fit-up and final inspection. Only fit-up has been checked. What can the inspector support today?",
+      "options": [
+        "Passing both entries",
+        "Failing the finished weld automatically",
+        "Copying the fit-up result into both entries",
+        "Recording fit-up and marking final inspection pending"
+      ],
+      "answer": "D",
+      "explanation": "Only the fit-up result has evidence. Record the outstanding work separately.",
+      "sources": [
+        {
+          "name": "CWB - CSA W178.2 inspector code of ethics",
+          "url": "https://www.cwbgroup.org/document/207"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/inspector-duties/#T-inspector-duties-2"
+    },
+    {
+      "id": "T-safety-1",
+      "set": "topics",
+      "topic": "Safety",
+      "question": "Which two entries share the same suggested shades in the OSHA 1910.252 guide?",
+      "options": [
+        "Torch soldering and torch brazing",
+        "Torch brazing and oxygen cutting of half inch plate",
+        "Torch soldering and SMAW with a 1/8 inch electrode",
+        "Light oxygen cutting and SMAW with a 1/8 inch electrode"
+      ],
+      "answer": "B",
+      "explanation": "Both the brazing and light cutting entries give 3 or 4 in this guide.",
+      "sources": [
+        {
+          "name": "OSHA 1910.252 - Welding, Cutting and Brazing",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/safety/#T-safety-1"
+    },
+    {
+      "id": "T-safety-2",
+      "set": "topics",
+      "topic": "Safety",
+      "question": "A practice card lists SMAW on 3/8-inch plate with a 3/32-inch electrode. Which dimension selects the SMAW row in the OSHA 1910.252(b)(2)(ii)(H) shade guide?",
+      "options": [
+        "Plate thickness of 3/8 inch",
+        "Their combined thickness",
+        "Electrode diameter of 3/32 inch",
+        "The difference between the two sizes"
+      ],
+      "answer": "C",
+      "explanation": "Use the electrode diameter for the SMAW grouping. The plate thickness describes the workpiece.",
+      "sources": [
+        {
+          "name": "OSHA 1910.252 - Welding, Cutting and Brazing",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252"
+        }
+      ],
+      "url": "https://rootpassprep.com/topics/safety/#T-safety-2"
+    },
+    {
+      "id": "S-01",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "The arrow points to the near corner of a T joint. What goes there?",
+      "options": [
+        "A square groove weld",
+        "An arrow-side fillet",
+        "A fillet only at the far corner",
+        "A fillet at each corner"
+      ],
+      "answer": "B",
+      "explanation": "The right triangle identifies a fillet. Its position below the line puts the weld at the corner the arrow touches.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-01",
+      "image": "symbols/svg/S-01.svg",
+      "image_description": "right triangle below the reference line."
+    },
+    {
+      "id": "S-02",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which instruction matches this callout?",
+      "options": [
+        "Weld both sides with fillets",
+        "Make an arrow-side fillet",
+        "Make an other-side bevel groove weld",
+        "Make an other-side fillet"
+      ],
+      "answer": "D",
+      "explanation": "The triangle is above the reference line. Mark the corner opposite the arrowhead for the fillet.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-02",
+      "image": "symbols/svg/S-02.svg",
+      "image_description": "right triangle above the reference line."
+    },
+    {
+      "id": "S-03",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "How should the two size marks be read?",
+      "options": [
+        "5 mm fillets on both sides",
+        "One 10 mm fillet",
+        "Two 5 mm segments on the arrow side",
+        "5 mm bevels on both edges"
+      ],
+      "answer": "A",
+      "explanation": "Each triangle has its own size to the left. Each side therefore gets a 5 mm fillet.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-03",
+      "image": "symbols/svg/S-03.svg",
+      "image_description": "right triangle above and below the reference line, 5 on the left."
+    },
+    {
+      "id": "S-04",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which groove does the pair of straight parallel strokes specify?",
+      "options": [
+        "Single V",
+        "Single bevel",
+        "Arrow-side square groove",
+        "Single U"
+      ],
+      "answer": "C",
+      "explanation": "The strokes show square edges. They carry no dimension for the gap between those edges.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-04",
+      "image": "symbols/svg/S-04.svg",
+      "image_description": "two parallel upright strokes below the reference line."
+    },
+    {
+      "id": "S-05",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Read this groove weld symbol. Which weld does it call for?",
+      "options": [
+        "Single J",
+        "Single bevel",
+        "Arrow-side single V",
+        "Single U"
+      ],
+      "answer": "C",
+      "explanation": "Trace the two strokes from their meeting point. Both slope away from it, forming a V.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-05",
+      "image": "symbols/svg/S-05.svg",
+      "image_description": "two straight strokes meeting at a point on the line below the reference line."
+    },
+    {
+      "id": "S-06",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Read this groove weld symbol and its broken arrow.",
+      "options": [
+        "Arrow-side single bevel",
+        "Arrow-side single J",
+        "Double V",
+        "Square groove"
+      ],
+      "answer": "A",
+      "explanation": "One straight slope beside an upright indicates a single bevel. The break directs attention to the member to prepare.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-06",
+      "image": "symbols/svg/S-06.svg",
+      "image_description": "one vertical and one sloping stroke meeting on the line below the reference line."
+    },
+    {
+      "id": "S-07",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "The symbol has two curved flanks. Which groove and side does it call for?",
+      "options": [
+        "Arrow-side V",
+        "Other-side J",
+        "Arrow-side U",
+        "Other-side U"
+      ],
+      "answer": "D",
+      "explanation": "A short stem from the line ending in a cup with two curved sides is a U. The mark is above the line, on the other side.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-07",
+      "image": "symbols/svg/S-07.svg",
+      "image_description": "a short stem from the line ending in a cup with two curved sides above the reference line."
+    },
+    {
+      "id": "S-08",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which groove weld does this symbol call for, and on which side?",
+      "options": [
+        "Single bevel",
+        "Arrow-side single J",
+        "Single U",
+        "Square groove"
+      ],
+      "answer": "B",
+      "explanation": "An upright from the line with a curved branch is a J: one member stays square and the member the broken arrow points to gets the curved preparation. The mark is below the line, on the arrow side.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-08",
+      "image": "symbols/svg/S-08.svg",
+      "image_description": "one vertical side from the line and a curved side branching from it below the reference line."
+    },
+    {
+      "id": "S-09",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What dimension should be checked with a fillet leg gauge?",
+      "options": [
+        "8 mm",
+        "75 mm",
+        "67 mm",
+        "83 mm"
+      ],
+      "answer": "A",
+      "explanation": "The number on the left gives the leg size. The 75 on the right gives the length along the joint.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-09",
+      "image": "symbols/svg/S-09.svg",
+      "image_description": "right triangle below the reference line, 8 on the left, 75 on the right."
+    },
+    {
+      "id": "S-10",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What is the clear gap between successive weld segments?",
+      "options": [
+        "40 mm",
+        "120 mm",
+        "160 mm",
+        "80 mm"
+      ],
+      "answer": "D",
+      "explanation": "Centers are 120 mm apart. Subtract one full 40 mm segment, or half a segment at each end of the gap, to get 80 mm.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-10",
+      "image": "symbols/svg/S-10.svg",
+      "image_description": "right triangle below the reference line, 6 on the left, 40-120 on the right."
+    },
+    {
+      "id": "S-11",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "How should the two rows of welds line up?",
+      "options": [
+        "Staggered at 30 mm pitch",
+        "Chain fillets, 4 mm legs, 30 mm long at 90 mm pitch",
+        "Continuous 4 mm fillets",
+        "Chain fillets, 90 mm long at 30 mm pitch"
+      ],
+      "answer": "B",
+      "explanation": "The triangles align across the line, so opposing segments line up. Each 30 mm run repeats every 90 mm along its row.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-11",
+      "image": "symbols/svg/S-11.svg",
+      "image_description": "right triangle above and below the reference line, 4 on the left, 30-90 on the right."
+    },
+    {
+      "id": "S-12",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which layout matches the displaced triangles?",
+      "options": [
+        "Chain fillets at 80 mm pitch",
+        "Two continuous fillets",
+        "Staggered fillets, 5 mm legs, 25 mm long at 80 mm pitch",
+        "Staggered fillets at 25 mm pitch"
+      ],
+      "answer": "C",
+      "explanation": "The offset moves one row of segments along the joint relative to the other. Pitch is still 80 mm within each row.",
+      "sources": [
+        {
+          "name": "LibreTexts - Fillet Weld Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.06%3A_Fillet_Weld_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-12",
+      "image": "symbols/svg/S-12.svg",
+      "image_description": "right triangle above and below the reference line, 5 on the left, 25-80 on the right, triangles offset horizontally."
+    },
+    {
+      "id": "S-13",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "A tube meets a base plate. Which path should the inspector follow?",
+      "options": [
+        "One face only",
+        "Two opposite faces",
+        "One spot at each corner",
+        "A 6 mm arrow-side fillet around the entire joint"
+      ],
+      "answer": "D",
+      "explanation": "The circle at the arrow elbow extends the fillet around the perimeter, including the portions hidden in this view.",
+      "sources": [
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-13",
+      "image": "symbols/svg/S-13.svg",
+      "image_description": "right triangle below the reference line, 6 on the left, circle at the elbow."
+    },
+    {
+      "id": "S-14",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Where is this connection to be welded?",
+      "options": [
+        "In the field with an 8 mm arrow-side fillet",
+        "In the shop with an 8 mm fillet",
+        "All around in the shop",
+        "On both sides in the field"
+      ],
+      "answer": "A",
+      "explanation": "The pennant at the junction specifies field work. The single triangle below the line gives the side.",
+      "sources": [
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-14",
+      "image": "symbols/svg/S-14.svg",
+      "image_description": "right triangle below the reference line, 8 on the left, flag at the elbow."
+    },
+    {
+      "id": "S-15",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What must happen to the fillet face?",
+      "options": [
+        "Machine it convex",
+        "Grind it concave",
+        "Grind it flat",
+        "Leave the contour unrestricted"
+      ],
+      "answer": "C",
+      "explanation": "The short straight mark parallel to the diagonal specifies a flat face. G specifies grinding as the finishing method.",
+      "sources": [
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-15",
+      "image": "symbols/svg/S-15.svg",
+      "image_description": "right triangle below the reference line, straight contour with G."
+    },
+    {
+      "id": "S-16",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which profile should the finished face have?",
+      "options": [
+        "Concave",
+        "Convex",
+        "Flat",
+        "No contour specified"
+      ],
+      "answer": "B",
+      "explanation": "The arc bows away from the triangle. The face should bulge outward between the toes.",
+      "sources": [
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-16",
+      "image": "symbols/svg/S-16.svg",
+      "image_description": "right triangle below the reference line, outward bow alongside the diagonal."
+    },
+    {
+      "id": "S-17",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What does the open rectangle opposite the V require?",
+      "options": [
+        "A second V",
+        "A plug through the plate",
+        "Backing at the root",
+        "Grinding on the reverse face"
+      ],
+      "answer": "C",
+      "explanation": "The rectangle on the side opposite the groove indicates backing to support the root during welding.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-17",
+      "image": "symbols/svg/S-17.svg",
+      "image_description": "two straight strokes meeting at a point on the line below the reference line, open rectangle above."
+    },
+    {
+      "id": "S-18",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "The rectangle straddles a break in the reference line. What belongs between the prepared edges?",
+      "options": [
+        "A spacer",
+        "A backing strip under the joint",
+        "A second fillet",
+        "A row of plugs"
+      ],
+      "answer": "A",
+      "explanation": "The centered rectangle locates a spacer in the root opening. A backing symbol would sit entirely on the opposite side of the line.",
+      "sources": [
+        {
+          "name": "LibreTexts - Supplementary Welding Symbols",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01:_Chapters/1.05:_Supplementary_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-18",
+      "image": "symbols/svg/S-18.svg",
+      "image_description": "two straight strokes meeting at a point on the line above and below the reference line, rectangle centered across a break in the line."
+    },
+    {
+      "id": "S-19",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What does the filled half circle above the groove indicate?",
+      "options": [
+        "Removable backing",
+        "Melt-through with visible root reinforcement",
+        "A separate back weld",
+        "A concave face"
+      ],
+      "answer": "B",
+      "explanation": "The solid semicircle calls for melt-through. Look for reinforcement on the side opposite the groove weld.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-19",
+      "image": "symbols/svg/S-19.svg",
+      "image_description": "two straight strokes meeting at a point on the line below the reference line, solid half circle above."
+    },
+    {
+      "id": "S-20",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "The upper plate has circular holes. Which weld fills each opening to join it to the plate below?",
+      "options": [
+        "A spot weld",
+        "A slot weld",
+        "A seam weld",
+        "A plug weld"
+      ],
+      "answer": "D",
+      "explanation": "The rectangle is shared by plug and slot welds. The diameter mark and round hole identify a plug weld.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-20",
+      "image": "symbols/svg/S-20.svg",
+      "image_description": "wide rectangle below the reference line, ⌀16 on the left."
+    },
+    {
+      "id": "S-21",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "The detail shows elongated openings. What does the rectangle specify here?",
+      "options": [
+        "Slot welds 10 mm wide and 50 mm long at 150 mm pitch",
+        "Round plug welds 50 mm across",
+        "Fillets 150 mm long",
+        "A continuous seam 10 mm wide"
+      ],
+      "answer": "A",
+      "explanation": "The elongated opening makes this a slot weld. Read width at left, then slot length and center spacing at right.",
+      "sources": [
+        {
+          "name": "Miller - How to Read and Understand Weld Symbols",
+          "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/welding-basics/how-to-read-and-understand-weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-21",
+      "image": "symbols/svg/S-21.svg",
+      "image_description": "wide rectangle below the reference line, 10 on the left, 50-150 on the right."
+    },
+    {
+      "id": "S-22",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What kind of resistance weld is marked at the center of the line?",
+      "options": [
+        "Seam",
+        "Plug",
+        "Spot",
+        "Slot"
+      ],
+      "answer": "C",
+      "explanation": "The plain circle sits on the line away from the elbow. RSW confirms resistance spot welding.",
+      "sources": [
+        {
+          "name": "TWI - Weld Symbols",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-22",
+      "image": "symbols/svg/S-22.svg",
+      "image_description": "circle on the reference line, RSW in the tail."
+    },
+    {
+      "id": "S-23",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which process makes the indicated line of overlapping resistance welds?",
+      "options": [
+        "Resistance spot welding",
+        "Resistance seam welding",
+        "Plug welding",
+        "Fillet welding"
+      ],
+      "answer": "B",
+      "explanation": "The extra parallel bars across the circle distinguish a seam from a spot. RSEW confirms the process.",
+      "sources": [
+        {
+          "name": "TWI - Weld Symbols",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-23",
+      "image": "symbols/svg/S-23.svg",
+      "image_description": "circle with two additional horizontal bars on the reference line, RSEW in the tail."
+    },
+    {
+      "id": "S-24",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "Which operation comes first in this two-step callout?",
+      "options": [
+        "Make the fillet first",
+        "Make both welds simultaneously",
+        "Choose either weld",
+        "Make the V groove weld first"
+      ],
+      "answer": "D",
+      "explanation": "Start with the reference line nearest the arrow and work outward. The V is on the first line and the fillet is on the next.",
+      "sources": [
+        {
+          "name": "Moran - Interpretation of Metal Fab Drawings, 1.04 Basics of Welding Symbols (multiple reference lines; the line nearest the arrow is the first operation)",
+          "url": "https://workforce.libretexts.org/Bookshelves/Manufacturing/Interpretation_of_Metal_Fab_Drawings_(Moran)/01%3A_Chapters/1.04%3A_Basics_of_Welding_Symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-24",
+      "image": "symbols/svg/S-24.svg",
+      "image_description": "two straight strokes meeting at a point on the line below the reference line, second line above with a triangle below it."
+    },
+    {
+      "id": "S-25",
+      "set": "symbols",
+      "topic": "Welding symbols",
+      "question": "What additional instruction appears in the forked tail?",
+      "options": [
+        "Grind the fillet flat",
+        "Use gas metal arc welding",
+        "Move the work to the field",
+        "Apply a second fillet"
+      ],
+      "answer": "B",
+      "explanation": "The tail names the process, GMAW. The triangle below the line still specifies an arrow-side fillet.",
+      "sources": [
+        {
+          "name": "TWI - Weld Symbols",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-symbols"
+        }
+      ],
+      "url": "https://rootpassprep.com/practice/welding-symbols-quiz/#S-25",
+      "image": "symbols/svg/S-25.svg",
+      "image_description": "right triangle below the reference line, GMAW in the tail."
+    }
+  ]
+}
